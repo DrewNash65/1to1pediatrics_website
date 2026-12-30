@@ -5,6 +5,7 @@ import { InfoSection } from "@/components/sections/info-section"
 import { FeatureGrid } from "@/components/sections/feature-grid"
 import { CTASection } from "@/components/sections/cta-section"
 import { TestimonialList } from "@/components/sections/testimonial-list"
+import { TelehealthStartSection } from "@/components/sections/telehealth-start"
 
 interface PageBuilderProps {
   content: ContentPage
@@ -32,6 +33,8 @@ export function PageBuilder({ content }: PageBuilderProps) {
             return <CTASection key={index} {...section.content} />
           case "testimonial":
             return <TestimonialList key={index} {...section.content} />
+          case "telehealth-start":
+            return <TelehealthStartSection key={index} {...section.content} />
           default:
             return null
         }

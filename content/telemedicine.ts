@@ -69,7 +69,7 @@ export const telemedicineContent: ContentPage = {
       }
     },
     {
-      type: "features",
+      type: "telehealth-start",
       content: {
         title: "Start Your Telemedicine Visit",
         subtitle: "Click on your provider's link to begin your virtual appointment",

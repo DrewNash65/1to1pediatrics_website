@@ -5,7 +5,7 @@ export interface ContentPage {
 }
 
 export interface ContentSection {
-  type: "hero" | "info" | "features" | "cta" | "testimonial" | "accordion"
+  type: "hero" | "info" | "features" | "cta" | "testimonial" | "accordion" | "telehealth-start"
   content?: any
 }
 
